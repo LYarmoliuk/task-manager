@@ -58,14 +58,20 @@ nav:
           - "Реєстр ADR": architecture/adr/index.md
       - "Handover Package — task-manager": architecture/handover.md
       - "Регламент підтримки документації": architecture/maintenance.md
+  - "Рівень 5 · Експлуатація":
+      - "RB-001: розгортання релізу": runbooks/RB-001.md
+      - "SLA / SLO / Error Budget": operations/slo.md
+      - "Протокол і регламент CCB": change/ccb.md
+      - "Release Checklist (go/no-go)": change/release-checklist.md
 
 plugins:
   - search
   - git-revision-date-localized:
-      enable_creation_date: true
+      enable_creation_date: false
       type: date
       locale: uk
       fallback_to_build_date: true
+      enable_git_follow: false
   - mermaid2
   - swagger-ui-tag
   - mkdocstrings:

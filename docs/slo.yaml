@@ -1,0 +1,44 @@
+# SLA / SLO / SLI task-manager як код (ЛР№12). Джерело істини для алертів, Error Budget і change freeze.
+service: task-manager
+window_days: 30
+owner: '@LYarmoliuk'
+error_budget_formula: (100% - SLO) x 30 x 24 x 60 хв
+slis:
+- id: SLI-1
+  name: Доступність API
+  definition: Доля запитів до API, що завершилися відповіддю 2xx/3xx, серед усіх запитів за ковзне вікно 30 днів
+  good_events: HTTP status 200..399
+  total_events: усі HTTP-запити до застосунку
+  baseline_pct: 100.0
+  baseline_note: 'виміряно локально (60 запитів до GET /tasks, 2026-11-23 02:46:25; розподіл кодів {"200": 60})'
+  slo_pct: 99.5
+  sla_pct: 99.0
+  error_budget_min_30d: 216.0
+  sla_buffer_pp: 0.5
+- id: SLI-2
+  name: Латентність
+  definition: Доля запитів з латентністю < 300 мс (p95 за ковзне вікно 30 днів не вище 300 мс)
+  good_events: запити з тривалістю відповіді < 300 мс
+  total_events: усі HTTP-запити до застосунку
+  baseline_pct: 100.0
+  baseline_note: 'виміряно локально (60 запитів до GET /tasks, 2026-11-23 02:46:25; розподіл кодів {"200": 60})'
+  slo_pct: 99.0
+  sla_pct: 98.0
+  error_budget_min_30d: 432.0
+  sla_buffer_pp: 1.0
+- id: SLI-3
+  name: Успішність операцій запису
+  definition: Доля операцій запису (POST/PATCH/DELETE /tasks), що завершилися без 5xx, за вікно 30 днів
+  good_events: запити запису зі статусом < 500
+  total_events: усі запити запису
+  baseline_pct: 99.9
+  baseline_note: 'модельне значення: продакшн-трафіку немає; обґрунтування: 8 з 8 перевірок contract-тесту ЛР№11 успішні'
+  slo_pct: 99.0
+  sla_pct: 98.0
+  error_budget_min_30d: 432.0
+  sla_buffer_pp: 1.0
+error_budget_policy:
+  warn_at_burn_pct: 50
+  freeze_at_burn_pct: 100
+  freeze_scope: усі релізи, окрім виправлень стабільності й безпеки
+  unfreeze_when: бюджет відновився > 25% або завершено Post-Mortem з виконаними CAPA

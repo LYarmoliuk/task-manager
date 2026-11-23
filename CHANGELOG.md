@@ -6,6 +6,8 @@
 
 ### Added
 
+- Експлуатаційний пакет: runbook `RB-001`, розділ ISD «Експлуатаційна документація», `docs/slo.yaml`.
+
 - Документація як код: база знань MkDocs Material, OpenAPI-контракт `docs/api/openapi.yaml`, CI-конвеєр `docs.yml`.
 - Ендпоінт `GET /api/v2/stats` (краш-тест ЛР№10) описано в контракті.
 
