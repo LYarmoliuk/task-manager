@@ -64,6 +64,9 @@ nav:
       - "RFC-001: оновлення GitHub Actions": change/RFC-001.md
       - "Протокол і регламент CCB": change/ccb.md
       - "Release Checklist (go/no-go)": change/release-checklist.md
+      - "INC-001: Incident Report": incidents/INC-001.md
+      - "SWEBOK Maintenance Plan": maintenance-plan.md
+      - "Legacy-компонент: main": legacy/main.md
 
 plugins:
   - search
