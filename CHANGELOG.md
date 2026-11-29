@@ -6,6 +6,8 @@
 
 ### Added
 
+- Управління змінами: `RFC-001`, Impact Analysis (7 рівнів), протокол й регламент CCB, Release Checklist.
+
 - Експлуатаційний пакет: runbook `RB-001`, розділ ISD «Експлуатаційна документація», `docs/slo.yaml`.
 
 - Документація як код: база знань MkDocs Material, OpenAPI-контракт `docs/api/openapi.yaml`, CI-конвеєр `docs.yml`.

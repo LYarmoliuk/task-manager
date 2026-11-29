@@ -61,6 +61,7 @@ nav:
   - "Рівень 5 · Експлуатація":
       - "RB-001: розгортання релізу": runbooks/RB-001.md
       - "SLA / SLO / Error Budget": operations/slo.md
+      - "RFC-001: оновлення GitHub Actions": change/RFC-001.md
       - "Протокол і регламент CCB": change/ccb.md
       - "Release Checklist (go/no-go)": change/release-checklist.md
 

@@ -10,7 +10,7 @@ slis:
   good_events: HTTP status 200..399
   total_events: усі HTTP-запити до застосунку
   baseline_pct: 100.0
-  baseline_note: 'виміряно локально (60 запитів до GET /tasks, 2026-11-23 02:46:25; розподіл кодів {"200": 60})'
+  baseline_note: 'виміряно локально (60 запитів до GET /tasks, 2026-11-29 21:46:06; розподіл кодів {"200": 60})'
   slo_pct: 99.5
   sla_pct: 99.0
   error_budget_min_30d: 216.0
@@ -21,7 +21,7 @@ slis:
   good_events: запити з тривалістю відповіді < 300 мс
   total_events: усі HTTP-запити до застосунку
   baseline_pct: 100.0
-  baseline_note: 'виміряно локально (60 запитів до GET /tasks, 2026-11-23 02:46:25; розподіл кодів {"200": 60})'
+  baseline_note: 'виміряно локально (60 запитів до GET /tasks, 2026-11-29 21:46:06; розподіл кодів {"200": 60})'
   slo_pct: 99.0
   sla_pct: 98.0
   error_budget_min_30d: 432.0
