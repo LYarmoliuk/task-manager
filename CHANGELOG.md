@@ -6,6 +6,8 @@
 
 ### Added
 
+- CAPA-1: `app/ops_guard.py`, стримування відмов залежностей `app/main.py`; RB-002; алерт A-005; `docs/maintenance-plan.md`.
+
 - Інцидент INC-001 (симуляція): документація legacy-компонента, fault-injection, тест відмов.
 
 - Управління змінами: `RFC-001`, Impact Analysis (7 рівнів), протокол й регламент CCB, Release Checklist.
