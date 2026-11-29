@@ -1,0 +1,11 @@
+{
+ "module": "app.main",
+ "names": [
+  "dependency_raw",
+  "dependency_resilient"
+ ],
+ "called": [
+  "get_dependency_with_resilience",
+  "request_dependency"
+ ]
+}

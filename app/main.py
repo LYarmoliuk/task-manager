@@ -97,3 +97,8 @@ def lab10_stats_v2():
     import os
     ttl = int(os.environ.get("STATS_V2_TTL", "60"))
     return {"version": 2, "ttl": ttl, "source": "lab10-crash-test"}
+
+# --- ЛР№12, CAPA-1: стримування відмов залежностей ---
+from app.ops_guard import guard_module  # noqa: E402
+
+guard_module(globals(), ['dependency_raw', 'dependency_resilient'])

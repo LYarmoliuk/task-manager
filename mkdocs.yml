@@ -58,14 +58,27 @@ nav:
           - "Реєстр ADR": architecture/adr/index.md
       - "Handover Package — task-manager": architecture/handover.md
       - "Регламент підтримки документації": architecture/maintenance.md
+  - "Рівень 5 · Експлуатація":
+      - "RB-001: розгортання релізу": runbooks/RB-001.md
+      - "RB-002: збій залежності legacy-модуля": runbooks/RB-002.md
+      - "SLA / SLO / Error Budget": operations/slo.md
+      - "RFC-001: оновлення GitHub Actions": change/RFC-001.md
+      - "Протокол і регламент CCB": change/ccb.md
+      - "Release Checklist (go/no-go)": change/release-checklist.md
+      - "INC-001: Incident Report": incidents/INC-001.md
+      - "INC-001: Post-Mortem і RCA": incidents/INC-001-postmortem.md
+      - "CAPA-001: план дій": incidents/CAPA-001.md
+      - "SWEBOK Maintenance Plan": maintenance-plan.md
+      - "Legacy-компонент: main": legacy/main.md
 
 plugins:
   - search
   - git-revision-date-localized:
-      enable_creation_date: true
+      enable_creation_date: false
       type: date
       locale: uk
       fallback_to_build_date: true
+      enable_git_follow: false
   - mermaid2
   - swagger-ui-tag
   - mkdocstrings:
